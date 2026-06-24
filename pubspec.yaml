@@ -1,0 +1,22 @@
+name: eksplor_jiput
+description: Aplikasi Smart Tourism & Culinary Jiput
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_maps_flutter: ^2.5.0
+  google_generative_ai: ^0.2.0
+  image_picker: ^1.0.7
+  url_launcher: ^6.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
